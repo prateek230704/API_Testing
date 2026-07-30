@@ -1,0 +1,44 @@
+[
+  {
+    "path": "/api/users",
+    "method": "GET",
+    "auth_required": false,
+    "params": {},
+    "headers": {}
+  },
+  {
+    "path": "/api/users/1",
+    "method": "GET",
+    "auth_required": true,
+    "params": {"id": "1"},
+    "headers": {}
+  },
+  {
+    "path": "/api/users/1",
+    "method": "PUT",
+    "auth_required": true,
+    "body": {"name": "test"},
+    "headers": {}
+  },
+  {
+    "path": "/api/search",
+    "method": "GET",
+    "auth_required": false,
+    "params": {"q": "test"},
+    "headers": {}
+  },
+  {
+    "path": "/api/products",
+    "method": "GET",
+    "auth_required": false,
+    "params": {"limit": "10"},
+    "headers": {}
+  },
+  {
+    "path": "/api/orders",
+    "method": "GET",
+    "auth_required": true,
+    "params": {},
+    "headers": {}
+  }
+]
